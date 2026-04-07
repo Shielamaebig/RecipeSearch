@@ -9,7 +9,7 @@ interface SearchBarProps {
 
 export const SearchBar: React.FC<SearchBarProps> = ({ searchQuery, setSearchQuery, handleSearch }) => {
   return (
-    <Box component="form" onSubmit={handleSearch} sx={{ mb: 10, display: 'flex', gap: 2, maxWidth: 800, mx: 'auto' }}>
+    <Box component="form" onSubmit={handleSearch} sx={{ mb: 6, display: 'flex', gap: 2, maxWidth: 800, mx: 'auto' }}>
       <TextField
         variant="outlined"
         placeholder="Search recipes..."
@@ -19,8 +19,8 @@ export const SearchBar: React.FC<SearchBarProps> = ({ searchQuery, setSearchQuer
         sx={{ 
           '& .MuiOutlinedInput-root': { 
             borderRadius: 0,
-            fontSize: { xs: '1.2rem', md: '1.5rem' },
-            padding: '4px',
+            fontSize: { xs: '1rem', md: '1.1rem' },
+            padding: '2px',
             backgroundColor: 'transparent',
             '& fieldset': { 
               borderColor: 'text.primary', 
@@ -42,7 +42,7 @@ export const SearchBar: React.FC<SearchBarProps> = ({ searchQuery, setSearchQuer
         variant="contained" 
         color="primary" 
         disableElevation
-        sx={{ borderRadius: 0, px: 6, py: 2, fontWeight: 800, fontSize: '1.1rem', letterSpacing: '0.05em' }}
+        sx={{ borderRadius: 0, px: 4, py: 1.5, fontWeight: 700, fontSize: '0.9rem', letterSpacing: '0.05em' }}
       >
         SEARCH
       </Button>

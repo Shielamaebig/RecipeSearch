@@ -14,14 +14,14 @@ export const Header: React.FC<HeaderProps> = ({ mode, onModeChange }) => {
       borderBottom: '1px solid',
       borderColor: 'divider'
     }}>
-      <Toolbar sx={{ minHeight: '80px !important', px: { xs: 2, md: 6 } }}>
-        <Typography variant="h5" component="div" sx={{
+      <Toolbar sx={{ minHeight: '64px !important', px: { xs: 2, md: 4 } }}>
+        <Typography variant="h6" component="div" sx={{
           flexGrow: 1,
-          fontWeight: 800,
+          fontWeight: 700,
           color: 'text.primary',
           display: 'flex',
           alignItems: 'center',
-          letterSpacing: '-0.05em'
+          letterSpacing: '-0.03em'
         }}>
           RECIPES.
         </Typography>

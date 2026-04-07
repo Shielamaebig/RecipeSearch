@@ -8,16 +8,16 @@ interface RandomMealButtonProps {
 
 export const RandomMealButton: React.FC<RandomMealButtonProps> = ({ onClick, loading }) => {
   return (
-    <Box sx={{ textAlign: 'center', mb: 4 }}>
+    <Box sx={{ textAlign: 'center', mb: 2 }}>
       <Button
         variant="outlined"
         onClick={onClick}
         disabled={loading}
         sx={{
-          px: 4,
-          py: 1.5,
-          fontSize: '1rem',
-          fontWeight: 700,
+          px: 3,
+          py: 1,
+          fontSize: '0.85rem',
+          fontWeight: 600,
           borderWidth: 2,
           '&:hover': {
             borderWidth: 2,

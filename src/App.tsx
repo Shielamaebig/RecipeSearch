@@ -74,11 +74,11 @@ function App() {
       <CssBaseline />
       <Header mode={mode} onModeChange={() => setMode(mode === 'light' ? 'dark' : 'light')} />
 
-      <Box sx={{ minHeight: '100vh', py: { xs: 8, md: 16 }, px: { xs: 2, md: 6 }, bgcolor: 'background.default' }}>
+      <Box sx={{ minHeight: '100vh', py: { xs: 4, md: 8 }, px: { xs: 2, md: 4 }, bgcolor: 'background.default' }}>
         <Container maxWidth="xl">
 
-          <Box sx={{ mb: 12, textAlign: 'center' }}>
-            <Typography variant="h3" component="h1" gutterBottom sx={{ fontSize: { xs: '3rem', md: '5rem' }, lineHeight: 1 }}>
+          <Box sx={{ mb: 6, textAlign: 'center' }}>
+            <Typography variant="h4" component="h1" gutterBottom sx={{ fontSize: { xs: '2rem', md: '3rem' }, lineHeight: 1 }}>
               Discover.<br />Create. Enjoy.
             </Typography>
           </Box>
@@ -99,8 +99,8 @@ function App() {
           <RandomMealButton onClick={handleRandomMeal} loading={loading} />
 
           {loading ? (
-            <Box sx={{ display: 'flex', justifyContent: 'center', mt: 10 }}>
-              <CircularProgress color="primary" size={60} thickness={3} />
+            <Box sx={{ display: 'flex', justifyContent: 'center', mt: 6 }}>
+              <CircularProgress color="primary" size={50} thickness={3} />
             </Box>
           ) : (
             <RecipeGrid
